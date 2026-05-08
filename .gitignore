@@ -1,0 +1,8 @@
+*.vcd
+*.jou
+*.log
+*.str
+*.tmp
+*.cache
+*.out
+a.out
